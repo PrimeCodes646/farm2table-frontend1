@@ -1,6 +1,6 @@
-# AgroLink - Farm Produce Marketing System 🌾
+Farm2Table- Farm Produce Marketing System 🌾
 
-AgroLink is a responsive frontend web app designed to connect farmers and customers. Built with HTML, CSS (Bootstrap), and JavaScript, it allows:
+Farm2Table is a responsive frontend web app designed to connect farmers and customers. Built with HTML, CSS (Bootstrap), and JavaScript, it allows:
 
 - 👨🏽‍🌾 Farmers to upload and showcase farm produce
 - 🛒 Customers to browse, add to cart, and checkout
@@ -16,4 +16,6 @@ AgroLink is a responsive frontend web app designed to connect farmers and custom
 ## Built With
 - HTML5
 - CSS3 (Bootstrap 5)
+
 - JavaScript (Vanilla)
+  
